@@ -14,9 +14,7 @@ export class SlaGeneratorService {
     constructor(
         private userService: UserService,
         private notifyService: NotificationService
-    ) {
-        userService.getOrganization();
-    }
+    ) {}
 
     public generateSLA(s: IService, app: IApplication, user: IUser) {
         const org = this.userService.getOrganization();
